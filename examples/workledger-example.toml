@@ -1,0 +1,40 @@
+[ledger]
+title = "Example freelance work ledger"
+client = "Example Client"
+currency = "EUR"
+reference = "EXAMPLE-2026-001"
+terms_basis = "Fictional values for local review only; not a contract, invoice, or payment record."
+
+[[sessions]]
+position = 1
+id = "mix-consult"
+date = "2026-08-01"
+label = "Fictional mix consultation"
+role = "mix engineer"
+billing = "hourly"
+duration_minutes = 90
+rate_cents_per_hour = 6500
+state = "approved"
+
+[[sessions]]
+position = 2
+id = "revision-pass"
+date = "2026-08-02"
+label = "Fictional revision pass"
+role = "mix engineer"
+billing = "fixed"
+duration_minutes = 45
+fee_cents = 8500
+state = "draft"
+
+[[sessions]]
+position = 3
+id = "edit-day"
+date = "2026-08-03"
+label = "Fictional edit day"
+role = "sound editor"
+billing = "hourly"
+duration_minutes = 60
+rate_cents_per_hour = 6500
+state = "invoiced"
+invoice_reference = "EXAMPLE-INV-01"
